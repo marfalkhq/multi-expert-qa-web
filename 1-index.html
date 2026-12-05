@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>خبراء متعددون — إجابات موثقة من مصادر عامة</title>
+<meta name="description" content="نظام خبراء متعدد يعمل بالكامل في المتصفح: موجّه يختار المتخصصين، ومتخصصون يجلبون من مصادر عامة، ومجمّع يعرض إجابة واحدة مع روابط المصادر. بلا مفاتيح وبلا خادم.">
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-row">
+    <div class="brand">
+      <span class="mark" aria-hidden="true">خ</span>
+      <span id="brandName">خبراء متعددون</span>
+    </div>
+    <div class="lang" role="group" aria-label="Language / اللغة">
+      <button type="button" id="btnAr" class="on" data-lang="ar" aria-pressed="true">ع</button>
+      <button type="button" id="btnEn" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <h1 id="h1">اسأل سؤالاً، واحصل على إجابة موثقة</h1>
+  <p class="sub" id="sub"></p>
+
+  <form id="form" autocomplete="off">
+    <label class="sr-only" for="q" id="qLabel">سؤالك</label>
+    <input id="q" name="q" type="text" inputmode="search" enterkeyhint="search" placeholder="اكتب سؤالك…" autocomplete="off" spellcheck="false">
+    <button type="submit" id="ask">اسأل</button>
+  </form>
+
+  <div class="examples" id="examples"></div>
+
+  <p class="flow" id="flow"></p>
+
+  <section id="result" aria-live="polite"></section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="src-title" id="srcTitle"></p>
+    <ul class="src-list" id="srcList"></ul>
+    <p class="fine" id="fine"></p>
+    <p class="fine" id="fine2"></p>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
