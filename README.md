@@ -22,10 +22,10 @@ This is the "anyone can open it from a link" companion to the Python CLI/web ver
 
 ## Screenshots
 
-Phone-viewport screenshots of the live page, taken on the deployed page at https://marfalkhq.github.io/multi-expert-qa-web/:
+Phone-viewport screenshots were taken on the deployed page at https://marfalkhq.github.io/multi-expert-qa-web/ :
 
-![Arabic, World Bank answer](docs/demo-ar.png)
-![English, Wikipedia answer](docs/demo-en.png)
+- Arabic, RTL: "كم عدد سكان مصر؟" answered from the World Bank with 118,365,995 people for 2025, plus the contributor chip and the source link.
+- English, LTR: "What is the capital of Japan?" answered from Wikipedia.
 
 ## Every source was tested from a browser before it was used
 
